@@ -1,0 +1,16 @@
+{
+  "name": "natal-chart-function",
+  "description": "Isolated Cloud Function for generating natal charts using Swiss Ephemeris",
+  "version": "1.0.0",
+  "main": "index.js",
+  "engines": {
+    "node": "18"
+  },
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.4.2",
+    "firebase-functions": "^5.0.0",
+    "swisseph": "^0.5.17"
+  },
+  "private": false,
+  "license": "GPL-3.0"
+}
